@@ -2,6 +2,13 @@
 
 এটা একদম নতুন সাইট। Viral Clips Hub নয়, ClipNest v1-ও নয়, পুরনো allvideoupdate26.vercel.app-ও নয়।
 
+## v2.1 — লাইভ টেস্টের ৫টা ভুল ঠিক করা
+- Pagination: এখন "Load more" বাটন আছে — ১২টা দেখিয়ে বাকি ৮টা খুলে "Showing 20 of 20 videos" হয়
+- Thumbnail: সব ছবি এখন ভিডিওর সঙ্গে মিলে যায় (Big Buck Bunny / Sintel-এর আসল পোস্টার, জেলিফিশ / ফুল / সার্ফিং-এর আসল ছবি)
+- Contact: যোগাযোগের বট @ViralClipsHubsV1_Bot — https://t.me/ViralClipsHubsV1_Bot
+- Sort: Trending খুললে dropdown-ও "Trending" দেখায়
+- Filter reset: Favorites / History / About খুললে আগের সার্চ-ক্যাটাগরি-সর্ট মুছে ডিফল্ট ভিউ আসে
+
 ## কী আছে
 - ডেটাবেস নেই, Firebase নেই, ব্যাকএন্ড নেই — শুধু HTML/CSS/JS
 - ২০টা পরিষ্কার ভিডিও, সার্চ, ক্যাটাগরি, Latest/Trending, প্লেয়ার, Favorites, History, Share
